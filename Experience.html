@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephen</title>
+    <link rel="stylesheet" href="Design.css">
+</head>
+<body>
+  <div class="container fade-in">
+        <header>
+            <nav>
+            <div class="nav-brand"> <div class="logo">
+            <img src="20260310_165417.png">
+            </div></div>
+           <!-- Animated Hamburger Icon -->
+        <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="Homepage.html">Home</a>
+            <a href="Experience.html">About</a>
+            <a href="Gallery.html">My Work</a>
+            <a href="Contact.html">Contact Me</a>
+        </div>
+    </nav>
+           
+        </header>
+
+        <main>
+            <section class="content">            
+                <div class="experience-grid">
+                    <!-- Experience Items (same as before) -->
+                    <div class="column">
+                        <div class="exp-item" tabindex="0">
+                            <h3>Flame Of Fire Generation</h3>
+                            <p>2023 till date</p>
+                        </div>
+                        <div class="exp-item" tabindex="0">
+                            <h3>Life Intact International</h3>
+                            <p>March till date</p>
+                        </div>
+                        <div class="exp-item" tabindex="0">
+                            <h3>Fountain of victory (MZUNI)</h3>
+                            <p>April till date</p>
+                        </div>
+                        <div class="exp-item" tabindex="0">
+                            <h3>Trade Vista Companies</h3>
+                            <p class="role">Social media graphic design</p>
+                            <p>2024</p>
+                             <a href="Gallery.html"  class="gallery-btn" onclick="openGallery()">VIEW MY GALLERY</a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="exp-item" tabindex="0">
+                            <h3>Slides Fit</h3>
+                            <p class="role">Internet graphic design</p>
+                            <p>2024</p>
+                        </div>
+                        <div class="exp-item" tabindex="0">
+                            <h3>PWAN Group</h3>
+                            <p>2024 till date</p>
+                        </div>
+                        <div class="exp-item" tabindex="0">
+                            <h3>Cake Culture Mw</h3>
+                            <p class="role">Internet graphic design</p>
+                            <p>2024</p>
+                        </div>
+                        <div class="exp-item" tabindex="0">
+                            <h3>Ted's Lavender</h3>
+                            <p class="role">Social media graphic design</p>
+                            <p>2024 till date</p>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="profile-area">
+                <img src="peom1.png" alt="Profile Picture" class="profile-img">
+            </div>
+        </main>
+  </div>
+
+    <script>
+        function openGallery() {
+            alert("Everything in my gallery was Designed by me.");
+        }
+    </script>
+<footer>
+
+<div class="linn"></div>
+
+<p>
+@2026. All rights Reserved.
+Made by Turner Chinula.
+</p>
+
+</footer>
+ <!-- Add this Script before </body> on every page -->
+    <script>
+        function toggleMenu() {
+            const menuIcon = document.querySelector('#mobile-menu');
+            const navLinks = document.querySelector('#nav-links');
+            menuIcon.classList.toggle('is-active');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephen</title>
+    <link rel="stylesheet" href="Design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body id="top">
+
+     <nav>
+            <div class="nav-brand"> <div class="logo">
+            <img src="20260310_165417.png">
+            </div></div>
+           <!-- Animated Hamburger Icon -->
+        <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="Homepage.html">Home</a>
+            <a href="Experience.html">About</a>
+            <a href="Gallery.html">My Work</a>
+            <a href="Contact.html">Contact Me</a>
+        </div>
+    </nav>
+ <section class="contact-container">
+        <div class="contact-info">
+            <h1>Contact me:</h1>
+            
+            <div class="info-item">
+                <p>Email:<span>steggahmwacfwamba@gmail.com</span></p>
+                <div class="line"></div>
+            </div>
+
+            <div class="info-item">
+                <p>Phone:<span>+265 980772447<br>     +265 883149001</span></p>
+                <div class="line"></div>
+            </div>
+
+            <div class="info-item">
+                <p>Location:<span>Lilongwe and Mzuzu, Malawi</span></p>
+                <div class="line"></div>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://chat.whatsapp.com/KdHPDbGvywAEuwQr0bG7QU?mode=gi_t" target="_blank" class="icon"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://web.facebook.com/babye.stegga" target="_blank" class="icon"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/baby_steggah" target="_blank" class="icon"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+            <button class="book-btn">Book me now</button>
+        </div>
+    </section>
+
+<div class="profile-area">
+                <img src="peom1.png" alt="Profile Picture" class="profile-img">
+            </div>
+
+<a href="#top">
+<button class="topButton">Top</button>
+</a>
+
+<footer>
+<div class="linn"></div>
+<p>@2026. All rights Reserved.Made by Turner Chinula.</p>
+</footer>
+ <!-- Add this Script before </body> on every page -->
+    <script>
+        function toggleMenu() {
+            const menuIcon = document.querySelector('#mobile-menu');
+            const navLinks = document.querySelector('#nav-links');
+            menuIcon.classList.toggle('is-active');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

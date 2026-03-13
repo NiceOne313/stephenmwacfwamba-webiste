@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephen</title>
+    <link rel="stylesheet" href="Design.css">
+</head>
+<body>
+
+  <nav>
+        <div class="nav-brand">Steve Mwakifwamba</div>
+        
+        <!-- Animated Hamburger Icon -->
+        <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="Homepage.html">Home</a>
+            <a href="Experience.html">About</a>
+            <a href="Gallery.html">My Work</a>
+            <a href="Contact.html">Contact Me</a>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <h1 class="bg-text top">Graphic</h1>
+        
+        <div class="content-wrapper">
+            <div class="left-col">
+                <span class="vertical-label">./PORTFOLIO</span>
+                <img src="20260310_165417.png" class="logo"><br>
+                <p class="tagline">BEING PASSIONATE IS A KEY OF<br>
+                    DESIGNING CREATIVE IDEAS.</p>
+                <a href="Experience.html" class="btn-explore"><span>Explore me</span> ↓</a>
+                
+            </div>
+
+            <div class="center-col">
+                <!-- Replace 'profile.png' with your second image filename -->
+                <img src="profile1.png" class="profile-image">
+            </div>
+
+        </div>
+
+        <h1 class="bg-text bottom">Designer</h1>
+    </main>
+     <!-- Add this Script before </body> on every page -->
+    <script>
+        function toggleMenu() {
+            const menuIcon = document.querySelector('#mobile-menu');
+            const navLinks = document.querySelector('#nav-links');
+            menuIcon.classList.toggle('is-active');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>

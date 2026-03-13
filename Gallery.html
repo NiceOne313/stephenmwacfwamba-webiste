@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephen</title>
+    <link rel="stylesheet" href="Design.css">
+</head>
+<body id="top">
+   <header>
+  <div class="container fade-in">
+        <header>
+        <nav>
+            <div class="nav-brand"> <div class="logo">
+            <img src="20260310_165417.png">
+            </div></div>
+           <!-- Animated Hamburger Icon -->
+        <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="Homepage.html">Home</a>
+            <a href="Experience.html">About</a>
+            <a href="Gallery.html">My Work</a>
+            <a href="Contact.html">Contact Me</a>
+        </div>
+    </nav>
+   </header>
+    <main class="gallery-grid">
+        <!-- 10 Gallery Items -->
+        <div class="gallery-container">
+    <!-- Generating 10 items. Replace 'image1.jpg' with your actual file names -->
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd1.jpeg" alt="Design 1"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd2.jpeg" alt="Design 2"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd3.jpeg" alt="Design 3"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd4.jpeg" alt="Design 4"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd5.jpeg" alt="Design 5"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd6.jpeg" alt="Design 6"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd7.jpeg" alt="Design 7"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd8.jpeg" alt="Design 8"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd9.jpeg" alt="Design 9"></div>
+    <div class="gallery-item" onclick="openLightbox(this)"><img src="ddd11.jpeg" alt="Design 10"></div>
+</div>
+
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="fullImage" src="" alt="Full View">
+</div>
+
+<script>
+    function openLightbox(element) {
+        const lightbox = document.getElementById('lightbox');
+        const fullImg = document.getElementById('fullImage');
+        fullImg.src = element.querySelector('img').src;
+        lightbox.style.display = 'flex';
+    }
+
+    function closeLightbox() {
+        document.getElementById('lightbox').style.display = 'none';
+    }
+</script>
+
+<a href="#top">
+<button class="topButton">Top</button>
+</a>
+
+<footer>
+<div class="linn"></div>
+<p>@2026. All rights Reserved.Made by Turner Chinula.</p>
+</footer>
+ <!-- Add this Script before </body> on every page -->
+    <script>
+        function toggleMenu() {
+            const menuIcon = document.querySelector('#mobile-menu');
+            const navLinks = document.querySelector('#nav-links');
+            menuIcon.classList.toggle('is-active');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
